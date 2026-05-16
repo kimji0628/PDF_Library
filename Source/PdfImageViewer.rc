@@ -1,0 +1,130 @@
+﻿// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+#include "afxres.h"
+/////////////////////////////////////////////////////////////////////////////
+// Korean (Korea) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE LANG_KOREAN, SUBLANG_KOREAN
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\PdfImageViewer.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINMENU MENU
+BEGIN
+    POPUP L"파일"
+    BEGIN
+        MENUITEM L"PDF 열기", IDM_PDF_OPEN
+        MENUITEM SEPARATOR
+        MENUITEM L"종료", ID_APP_EXIT
+    END
+    POPUP L"보기"
+    BEGIN
+        MENUITEM L"첫 페이지", ID_VIEW_FIRST_PAGE
+        MENUITEM L"이전 페이지", ID_VIEW_PREV_PAGE
+        MENUITEM L"다음 페이지", ID_VIEW_NEXT_PAGE
+        MENUITEM L"마지막 페이지", ID_VIEW_LAST_PAGE
+        MENUITEM SEPARATOR
+        MENUITEM L"확대", ID_VIEW_ZOOM_IN
+        MENUITEM L"축소", ID_VIEW_ZOOM_OUT
+        MENUITEM L"전체 페이지 맞춤", ID_VIEW_FIT_PAGE
+        MENUITEM L"실제 크기", ID_VIEW_ACTUAL_SIZE
+        MENUITEM SEPARATOR
+        MENUITEM L"썸네일 보기", ID_VIEW_THUMBNAILS
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PDFIMAGEVIEWER_DIALOG DIALOGEX 0, 0, 520, 400
+STYLE DS_SETFONT | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE WS_EX_APPWINDOW
+CAPTION L"회중 평일 집회 계획표"
+MENU IDR_MAINMENU
+FONT 9, "Malgun Gothic", 0, 0, 0x1
+BEGIN
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_PDFIMAGEVIEWER_DIALOG, DIALOG
+    BEGIN
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_PDFIMAGEVIEWER_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+#endif    // Korean (Korea) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
